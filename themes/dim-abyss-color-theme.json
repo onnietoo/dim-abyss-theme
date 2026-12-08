@@ -67,7 +67,7 @@
         "string.quoted"
       ],
       "settings": {
-        "foreground": "#9b765f"
+        "foreground": "#729b77"
       }
     },
     {
@@ -139,6 +139,14 @@
       ],
       "settings": {
         "foreground": "#788494"
+      }
+    },
+    {
+      "scope": [
+        "support.type.property-name.json"
+      ],
+      "settings": {
+        "foreground": "#88749e"
       }
     }
   ]

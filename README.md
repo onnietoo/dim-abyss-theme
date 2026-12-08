@@ -6,13 +6,11 @@ A deep navy (`#000c18`) VS Code theme inspired by Abyss, with subdued syntax col
 
 - **Deep Abyss Surface**: `#000c18` background across the editor, sidebar, activity bar, panel, title bar, and status bar.
 - **Borderless UI**: Transparent borders (`#00000000`) across panels, tabs, editor groups, and sidebars for a seamless layout.
-- **Dimmed Syntax Palette**: Muted blues, teal, and olive replace bright yellow and maroon accents.
+- **Dimmed Syntax Palette**: Muted green strings and purple JSON keys join the subdued blues, teal, and olive accents.
 - **Quiet Code Folding**: Transparent folded regions and muted folding controls avoid distracting color blocks.
 - **Semantic Highlighting**: Enabled by default.
 
 ## Screenshots
-
-![Dim Abyss Theme Screenshot 1](screenshots/1.png)
 
 ![Dim Abyss Theme Screenshot 2](screenshots/2.png)
 

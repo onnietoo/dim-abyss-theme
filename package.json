@@ -8,7 +8,7 @@
   "icon": "icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/onnietoo/dim-abyss-theme"
+    "url": "https://github.com/onnietoo/dim-abyss-theme.git"
   },
   "keywords": ["theme", "dark", "abyss", "dimmed", "minimal"],
   "engines": {
