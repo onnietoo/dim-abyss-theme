@@ -1,0 +1,27 @@
+{
+  "name": "dim-abyss-theme",
+  "displayName": "Clean Abyss Theme",
+  "description": "A clean and minimal dark theme for Visual Studio Code, designed to reduce eye strain and enhance focus.",
+  "version": "1.0.0",
+  "publisher": "onnietools",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/onnietoo/dim-abyss-theme"
+  },
+  "keywords": ["theme", "dark", "abyss", "dimmed", "minimal"],
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dim Abyss",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dim-abyss-color-theme.json"
+      }
+    ]
+  }
+}
